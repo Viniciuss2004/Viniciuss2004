@@ -45,7 +45,7 @@
 <h2 align="left">Projetos em destaque</h2>
 
 - ⚽ **[Reserva Campo](https://github.com/Viniciuss2004/reservacampo):** sistema de reserva de quadras esportivas, feito em equipe, com validação de conflito de horários e cálculo do valor. Java 21, Spring Boot, PostgreSQL, React e TypeScript.
-- 💬 **[FórumHub API](https://github.com/Viniciuss2004/Forum-Hub-Api):** API REST de fórum com login por token JWT, permissões por autor e testes automatizados. Java 17, Spring Boot, Spring Security e MySQL.
+- 💬 **[FórumHub API](https://github.com/Viniciuss2004/Forum-Hub-Api):** API REST de fórum com login por token JWT, permissões por autor, testes automatizados e deploy com Docker. Java 17, Spring Boot, Spring Security, MySQL e GitHub Actions. [Testar a API online](https://forum-hub-api.onrender.com/swagger-ui/index.html) (a primeira abertura pode levar de 2 a 3 minutos)
 - 📚 **[LiterAlura](https://github.com/Viniciuss2004/Literatura-com-API):** catálogo de livros em Java que consome uma API externa e salva os dados no PostgreSQL com Spring Data JPA.
 - ✅ **[Gerenciador de Tarefas](https://github.com/Viniciuss2004/Gerenciador-de-tarefas):** aplicação em React, TypeScript e Tailwind CSS. [Ver demonstração](https://gerenciador-de-tarefas-pearl-two.vercel.app)
 
